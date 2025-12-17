@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Environments
+env/
+venv/
+.venv/
+conda-env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/
+
+# Models & weights (IMPORTANT)
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# Data
+data/
+dataset/
+TBX11K/
